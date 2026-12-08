@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "organisateur-conversations-drive"
+version = "1.0.0"
+description = "Classe les exports SMS XML et WhatsApp texte par client dans Google Drive."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "google-api-python-client>=2.150,<3",
+  "google-auth-oauthlib>=1.2,<2",
+  "google-auth-httplib2>=0.2,<1",
+  "keyring>=24,<26",
+  "cryptography>=42",
+  "defusedxml>=0.7.1,<1",
+  "tzdata>=2024.1",
+]
+
+[project.scripts]
+conversations-drive = "conversation_drive.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["conversation_drive*"]

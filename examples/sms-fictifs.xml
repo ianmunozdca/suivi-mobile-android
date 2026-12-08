@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<smses count="3">
+  <sms address="+33600000001" date="1787669339312" type="1" body="Bonjour,&#10;Pouvez-vous me rappeler ?" contact_name="Client fictif A" />
+  <sms address="+33600000001" date="1787669406000" type="2" body="Bonjour, oui cet apres-midi." />
+  <sms address="+33600000002" date="1787669741000" type="1" body="Merci pour votre retour." contact_name="Client fictif B" />
+</smses>
